@@ -54,14 +54,14 @@ All eight datasets are evaluated using the fully connected hidden-layer sizes **
 
 | Dataset | Samples | Features | Classes |
 | --- | ---: | ---: | ---: |
+| Gas Sensor Array (GAS) | 5,531 | 19 | 10 |
 | bcdata | 569 | 30 | 2 |
 | digits | 1,797 | 64 | 10 |
-| gas | 5,531 | 19 | 10 |
-| MPJA_HAD | 345,600 | 34 | 6 |
 | sonar | 208 | 60 | 2 |
 | statlog_heart | 270 | 13 | 2 |
 | titanic | 891 | 7 | 2 |
 | ucihar | 10,299 | 561 | 6 |
+| MPJA_HAD | 345,600 | 34 | 6 |
 
 **[Download datasets from Google Drive](https://drive.google.com/drive/folders/126yEYNmUm800uCLty8qTvcnNgqz-000g?usp=sharing).** Raw CSVs are not committed. See [dataset setup](SOFTWARE/datasets/README.md) for names and checksums.
 
@@ -70,7 +70,7 @@ The training protocol uses Adam (learning rate 0.001), a 100-epoch maximum, earl
 ## Repository structure
 
 ```text
-BNN_FPGA_Benchmark/
+FS2026005/
 ├── SOFTWARE/
 │   ├── datasets/               # Dataset download instructions and metadata
 │   ├── models/                 # Trained checkpoints, predictions and metrics
