@@ -239,6 +239,4 @@ The GAS example illustrates how model size changes accuracy and hardware cost wi
 
 The project demonstrates a complete and reproducible path from trained BNN models to verified FPGA inference. The initial GAS experiments establish the foundation, while the parameterized tiled design makes systematic accuracy, latency, area and power comparisons across diverse datasets and model sizes practical. The complete benchmark, including the original hardware evidence and trained parameters, is preserved for independent evaluation.
 
----
 
-*Developed as part of the FPGA Station internship. The accompanying internship report documents the methodology, architecture and results in greater detail.*
